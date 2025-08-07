@@ -18,11 +18,11 @@ export default function AboutSection() {
                     className="text-center mb-16"
                 >
                     <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-                        About
+                        Get to know me
                     </h2>
-                    <p className="text-xl text-primary font-semibold">
+                    {/* <p className="text-xl text-primary font-semibold">
                         Ready to change the world
-                    </p>
+                    </p> */}
                 </motion.div>
 
                 <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -32,12 +32,6 @@ export default function AboutSection() {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className="space-y-6 text-left"
                     >
-                        <h3 className="text-4xl font-bold text-white">
-                            Hello!
-                        </h3>
-                        <p className="font-bold text-white">
-                            I'm Ezekiel Quintanilla
-                        </p>
                         
                         <div className="space-y-4 text-gray-300 leading-relaxed">
                             <p>
