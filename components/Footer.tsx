@@ -13,7 +13,7 @@ export default function Footer() {
                     className="text-center"
                 >
                     <p className="text-gray-400 text-sm">
-                        © 2025, Ezekiel Quintanilla.<br />All rights reserved.
+                        © 2025-2026, Ezekiel Quintanilla.<br />All rights reserved.
                     </p>
                 </motion.div>
             </div>

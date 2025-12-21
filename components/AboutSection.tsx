@@ -20,9 +20,6 @@ export default function AboutSection() {
                     <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
                         Get to know me
                     </h2>
-                    {/* <p className="text-xl text-primary font-semibold">
-                        Ready to change the world
-                    </p> */}
                 </motion.div>
 
                 <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -35,22 +32,22 @@ export default function AboutSection() {
                         
                         <div className="space-y-4 text-gray-300 leading-relaxed">
                             <p>
-                                Though I initially graduated from the University of Texas at Austin in 2014 with a BA in History, I have since discovered my true passion in software development. My self-taught journey led to my first tech role as a Software QA engineer in 2016.
+                                From History major to Master's candidate at Georgia Tech 🐝, my career has been defined by a love for learning and a refusal to back down from a challenge.
                             </p>
-                            
                             <p>
-                                Committed to learning, I earned an Associate's degree in Computer Science in 2020 while working full-time, and am now pursuing a Master's degree at Georgia Tech! 🐝
+                                I began my tech journey as a self-taught QA Engineer in 2016. Since then, I've dedicated myself to mastering the craft, earning a second degree in Computer Science while working full-time. Most recently, I was a Software Engineer at Whissle, Inc., where I helped build the future of speech recognition. My expertise includes:
                             </p>
-                            
+                            <ul className="list-disc list-inside text-gray-300">
+                                <li><b>Full Stack Development</b>: Building scalable, end-to-end solutions.</li>
+                                <li><b>DevOps & Infrastructure</b>: Optimizing cloud CI/CD pipelines.</li>
+                                <li><b>Quality Engineering</b>: Quality software above all else.</li>
+                            </ul>
                             <p>
-                                Currently, I work as a Software Engineer at Whissle, Inc. where we are researching and building cutting edge speech recognition technology. I've contributed to full stack development, software testing, and our cloud based CI/CD pipelines.
+                                When I'm not coding or studying, I'm looking for new ways to adapt, evolve, and push the boundaries of what I can build.
                             </p>
-                            
-                            <p>
-                                I love learning, adapting, overcoming obstacles, and am never one to back down 
-                                from a challenge.
-                            </p>
+                        </div>
 
+                        <div className="space-y-4 text-gray-300 leading-relaxed">
                             <p>
                                 Connect with me at the links below! 🤝
                             </p>
@@ -77,7 +74,7 @@ export default function AboutSection() {
                                     <div className="w-3 h-3 bg-primary rounded-full"></div>
                                     <span className="text-white font-semibold">Experience</span>
                                 </div>
-                                <p className="text-gray-300"><b>WHISSLE, INC.</b><br/>Software Engineer [2025 - Current]</p>
+                                <p className="text-gray-300"><b>WHISSLE, INC.</b><br/>Software Engineer [2025 - 2025]</p>
                                 <p className="text-gray-300"><b>INTERACTIONS, LLC</b><br/>Associate Application Developer [2022 - 2024]<br/>Software QA Engineer [2016 - 2022]</p>
 
                                 {/* Education */}
