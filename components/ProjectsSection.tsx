@@ -56,32 +56,32 @@ export default function ProjectsSection() {
 
     const projects = [
         {
-            title: "Discrete Time Event Simulator",
-            description: "Simulation of the scheduling and running of processes on a CPU with a priority queue, arrival/departure handlers for processes, and variable lambda and average service time values.",
-            link: "https://github.com/equintanilla20/CS3360/tree/main/pa2",
-            bg: "linear-gradient(135deg, #1e1b4b 0%, #141821 100%)",
-            tags: ["C++", "VSCode"]
-        },
-        {
-            title: "Sudoku Solver",
-            description: "An application using a backtracking algorithm to solve Sudoku puzzles",
-            link: "https://github.com/equintanilla20/javaOOP/tree/master/JavaSudokuFinal",
-            bg: "linear-gradient(135deg, #1e3a8a 0%, #141821 100%)",
-            tags: ["Java", "Eclipse"]
+            title: "Reliquary Tower",
+            description: "Full stack application for managing a collection of Magic: The Gathering cards and decks. Built with Next.js, Spring Boot, and PostgreSQL.",
+            link: "https://github.com/equintanilla20/reliquary-tower",
+            bg: "linear-gradient(135deg, #7c3aed 0%, #141821 100%)",
+            tags: ["Next.js", "Spring Boot", "PostgreSQL", "GraphQL", "Docker"]
         },
         {
             title: "Jammming",
             description: "A webapp used to build Spotify playlists and save them to the user's account - Made for the Codecademy Build Front End Webapps course & certification",
             link: "https://equintanilla20.github.io/jammming_v2",
             bg: "linear-gradient(135deg, #15803d 0%, #141821 100%)",
-            tags: ["Javascript", "React", "Node", "VSCode"]
+            tags: ["Javascript", "React", "Node"]
         },
         {
-            title: "Ravenous",
-            description: "A webapp for searching cuisines in a given city - Made for the Codecademy Build Front End Webapps course & certification",
-            link: "https://equintanilla20.github.io/ravenous",
-            bg: "linear-gradient(135deg, #991b1b 0%, #141821 100%)",
-            tags: ["Javascript", "React", "Node", "VSCode"]
+            title: "Discrete Time Event Simulator",
+            description: "Simulation of the scheduling and running of processes on a CPU with a priority queue, arrival/departure handlers for processes, and variable lambda and average service time values.",
+            link: "https://github.com/equintanilla20/CS3360/tree/main/pa2",
+            bg: "linear-gradient(135deg, #1e1b4b 0%, #141821 100%)",
+            tags: ["C++"]
+        },
+        {
+            title: "Sudoku Solver",
+            description: "An application using a backtracking algorithm to solve Sudoku puzzles",
+            link: "https://github.com/equintanilla20/javaOOP/tree/master/JavaSudokuFinal",
+            bg: "linear-gradient(135deg, #1e3a8a 0%, #141821 100%)",
+            tags: ["Java"]
         }
     ];
 

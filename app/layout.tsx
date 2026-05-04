@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: 'EQ Portfolio',
     images: [
       {
-        url: '/banner.jpg',
+        url: '/banner.png',
         width: 1200,
         height: 630,
         alt: 'Ezekiel Quintanilla Portfolio',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'EQ - Portfolio',
     description: 'Software Engineer Portfolio',
-    images: ['/banner.jpg'],
+    images: ['/banner.png'],
   },
   robots: {
     index: true,
