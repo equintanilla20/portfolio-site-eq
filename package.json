@@ -3,31 +3,31 @@
   "version": "2.0.0",
   "description": "Ezekiel Quintanilla - Portfolio Site",
   "private": true,
+  "engines": {
+    "node": ">=26.0.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
-    "framer-motion": "^10.16.0",
-    "lucide-react": "^0.292.0",
-    "next": "^16.2.4",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
-  },
-  "overrides": {
-    "glob": "^10.4.6"
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "autoprefixer": "^10.4.0",
-    "eslint": "^8.0.0",
-    "eslint-config-next": "^14.0.0",
-    "postcss": "^8.4.0",
-    "tailwindcss": "^3.3.0",
-    "typescript": "^5.0.0"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
   }
 }

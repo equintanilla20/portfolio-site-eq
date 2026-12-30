@@ -3,7 +3,8 @@
 import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Mail, Linkedin, Github } from 'lucide-react'
+import { Mail } from 'lucide-react'
+import { GitHubIcon, LinkedInIcon } from './BrandIcons'
 
 export default function ContactSection() {
     const ref = useRef(null);
@@ -18,13 +19,13 @@ export default function ContactSection() {
         {
             name: 'LinkedIn',
             href: 'https://www.linkedin.com/in/equintanilla20/',
-            icon: Linkedin,
+            icon: LinkedInIcon,
             description: 'Connect on LinkedIn'
         },
         {
             name: 'GitHub',
             href: 'https://www.github.com/equintanilla20',
-            icon: Github,
+            icon: GitHubIcon,
             description: 'Check out my GitHub'
         }
     ];
@@ -42,7 +43,7 @@ export default function ContactSection() {
                         Get In Touch
                     </h2>
                     <p className="text-xl text-gray-300">
-                        Let's connect and build something amazing together
+                        Let&apos;s connect and build something amazing together
                     </p>
                 </motion.div>
 
@@ -88,8 +89,8 @@ export default function ContactSection() {
                     className="text-center mt-12"
                 >
                     <p className="text-gray-400">
-                        I'm always open to new opportunities and collaborations.<br />
-                        Don't hesitate to reach out!
+                        I&apos;m always open to new opportunities and collaborations.<br />
+                        Don&apos;t hesitate to reach out!
                     </p>
                 </motion.div>
             </div>

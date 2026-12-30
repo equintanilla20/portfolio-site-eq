@@ -59,6 +59,9 @@ export default function Navigation() {
                     {/* Mobile menu button */}
                     <div className="md:hidden">
                         <button
+                            type="button"
+                            aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+                            aria-expanded={isOpen}
                             onClick={() => setIsOpen(!isOpen)}
                             className="text-gray-300 hover:text-primary transition-colors duration-200"
                         >

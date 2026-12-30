@@ -64,7 +64,7 @@ export default function IntroSection() {
                         transition={{ duration: 0.8, delay: 0.2 }}
                         className="text-5xl md:text-7xl font-bold text-white mb-6"
                     >
-                        Hi, I'm{' '}
+                        Hi, I&apos;m{' '}
                         <span className="text-primary">Zeke</span>
                     </motion.h1>
 
@@ -114,15 +114,19 @@ export default function IntroSection() {
                     animate={{ y: [0, 10, 0] }}
                     transition={{ duration: 2, repeat: Infinity }}
                 >
-                    <ChevronDown 
-                        className="text-gray-400 w-6 h-6 hover:text-primary hover:cursor-pointer transition-transform duration-200 hover:scale-125"
+                    <button
+                        type="button"
+                        aria-label="Scroll to About section"
                         onClick={() => {
                             window.scrollTo({
                                 top: window.innerHeight,
                                 behavior: 'smooth'
                             });
                         }}
-                    />
+                        className="text-gray-400 hover:text-primary transition-transform duration-200 hover:scale-125"
+                    >
+                        <ChevronDown className="w-6 h-6" />
+                    </button>
                 </motion.div>
             </motion.div>
         </section>

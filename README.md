@@ -1,44 +1,45 @@
 # EQ Portfolio - Next.js Version
 
-A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. Previous version was a simple and static Gatsby.js template.
+A modern, responsive portfolio website built with Next.js, React, TypeScript, and Tailwind CSS. Previously built on Gatsby.js.
 
-## 🚀 Features
+## Tech Stack
 
-- **Modern Tech Stack**: Next.js 14, TypeScript, Tailwind CSS
-- **Smooth Animations**: Framer Motion for beautiful transitions
-- **Responsive Design**: Mobile-first approach with Tailwind CSS
-- **Performance Optimized**: Next.js App Router and optimizations
-- **SEO Ready**: Built-in metadata and Open Graph support
+- **Framework:** Next.js 16 (App Router + Turbopack) & React 19
+- **Styling:** Tailwind CSS v4
+- **Animations:** Framer Motion
+- **Language:** TypeScript
+- **Runtime:** Node.js 26 LTS (pinned via `.nvmrc`)
 
-## 📦 Installation
+## Getting Started
 
-1. **Install dependencies**:
+1. **Use the pinned Node.js version** (optional, with `nvm`):
+   ```bash
+   nvm use
+   ```
+
+2. **Install dependencies**:
    ```bash
    npm install
    ```
 
-2. **Run the development server**:
+3. **Run the development server**:
    ```bash
    npm run dev
    ```
 
-3. **Open your browser** and navigate to `http://localhost:3000`
+4. **Open your browser** and navigate to `http://localhost:3000`.
 
-## 📱 Responsive Design
+## Scripts
 
-The portfolio is fully responsive with:
-- Mobile-first approach
-- Responsive typography
-- Adaptive layouts
-- Touch-friendly interactions
+- `npm run dev` — Start the Next.js development server
+- `npm run build` — Build the production bundle
+- `npm run start` — Start the production server
+- `npm run lint` — Run ESLint across the project
 
-## 🚀 Deployment
+## Deployment
 
-### Netlify
-1. Push code to GitHub
-2. Run Netlify CI/CD
-3. Deploy automatically
+Wired to auto-deploy to Netlify at [https://equintanilla.dev](https://equintanilla.dev) on pushes to `main`.
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).

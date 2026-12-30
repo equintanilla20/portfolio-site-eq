@@ -1,15 +1,32 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+})
+
+export const viewport: Viewport = {
+  themeColor: '#f6ad55',
+}
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://equintanilla.dev'),
   title: 'EQ - Portfolio',
   description: 'Ezekiel Quintanilla - Software Engineer Portfolio',
   keywords: ['software engineer', 'portfolio', 'react', 'nextjs', 'typescript'],
   authors: [{ name: 'Ezekiel Quintanilla' }],
   creator: 'Ezekiel Quintanilla',
+  manifest: '/manifest.json',
+  icons: {
+    icon: [
+      { url: '/favicon.ico' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
+  },
   openGraph: {
     title: 'EQ - Portfolio',
     description: 'Software Engineer Portfolio',
@@ -54,18 +71,10 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-        <link rel="manifest" href="/manifest.json" />
-        <meta name="theme-color" content="#f6ad55" />
-      </head>
+    <html lang="en" className={inter.variable}>
       <body className={inter.className}>
         {children}
       </body>
     </html>
   )
-} 
+}

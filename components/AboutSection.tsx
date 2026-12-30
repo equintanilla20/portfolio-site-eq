@@ -32,10 +32,10 @@ export default function AboutSection() {
                         
                         <div className="space-y-4 text-gray-300 leading-relaxed">
                             <p>
-                                From History major to Master's candidate at Georgia Tech 🐝, my career has been defined by a love for learning and a refusal to back down from a challenge.
+                                From History major to Master&apos;s candidate at Georgia Tech 🐝, my career has been defined by a love for learning and a refusal to back down from a challenge.
                             </p>
                             <p>
-                                I began my tech journey as a self-taught QA Engineer in 2016. Since then, I've dedicated myself to mastering the craft, earning a second degree in Computer Science while working full-time. Most recently, I was a Software Engineer at Whissle, Inc., where I helped build the future of speech recognition. My expertise includes:
+                                I began my tech journey as a self-taught QA Engineer in 2016. Since then, I&apos;ve dedicated myself to mastering the craft, earning a second degree in Computer Science while working full-time. Most recently, I was a Software Engineer at Whissle, Inc., where I helped build the future of speech recognition. My expertise includes:
                             </p>
                             <ul className="list-disc list-inside text-gray-300">
                                 <li><b>Full Stack Development</b>: Building scalable, end-to-end solutions.</li>
@@ -43,7 +43,7 @@ export default function AboutSection() {
                                 <li><b>Quality Engineering</b>: Quality software above all else.</li>
                             </ul>
                             <p>
-                                When I'm not coding or studying, I'm looking for new ways to adapt, evolve, and push the boundaries of what I can build.
+                                When I&apos;m not coding or studying, I&apos;m looking for new ways to adapt, evolve, and push the boundaries of what I can build.
                             </p>
                         </div>
 
